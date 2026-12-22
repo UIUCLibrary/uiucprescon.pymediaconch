@@ -29,8 +29,7 @@ build = ["nanobind", "cmake<4.0", "conan>2.0", "setuptools", {include-group = "f
 fix-up-wheel = ["delvewheel;os_name == 'nt'"]
 docs = [
     {include-group = "build"},
-    "sphinx",
-    'tomli;python_version<"3.11"',
+    "sphinx; python_version>'3.12'"
 ]
 dev = [
     {include-group = "docs"},
