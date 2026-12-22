@@ -765,6 +765,7 @@ pipeline {
                         UV_PYTHON_CACHE_DIR='/tmp/uvpython'
                         UV_CACHE_DIR='/tmp/uvcache'
                         UV_CONFIG_FILE="${createUnixUvConfig()}"
+                        UV_PYTHON='3.14'
                     }
                     stages{
                         stage('Setup'){
